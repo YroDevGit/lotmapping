@@ -2,7 +2,7 @@ addEventListener("DOMContentLoaded", async () => {
     LOADING.load(true);
     setTimeout(() => {
         LOADING.load(false)
-    }, 4500);
+    }, 5000);
     const c = document.getElementById('c'),
         x = c.getContext('2d'),
         picker = document.getElementById('color');
@@ -241,4 +241,8 @@ addEventListener("DOMContentLoaded", async () => {
         })
 
     };
+});
+
+CTR.click("#btn", () => {
+    window.history.back();
 });

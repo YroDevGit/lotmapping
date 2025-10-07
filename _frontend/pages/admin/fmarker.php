@@ -9,6 +9,14 @@
 </head>
 
 <body>
+    <div>
+        <div align="center" style="position: fixed;z-index:99999;top:5px;color:black;left:5px;">
+            <button id="btn">Back to previous page</button>
+        </div>
+        <div align='center' style="position: fixed;z-index:9999;top:5px;color:black;width:100%;left:0;">
+            <h1>Lot Management</h1>
+        </div>
+    </div>
     <input type="color" id="color" value="#ff0000">
     <canvas id="c"></canvas>
 
